@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    min-height: 100vh;
+}
+.panel {
+    width: 260px;
+    background-color: #e9e9e9;
+    padding: 25px;
+    text-align: center;
+    border-right: 4px solid #1000ee;
+}
+.panel img {
+    width: 220px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.panel h2 {
+    color: #111111;
+}
+.panel p {
+    color: #555555;
+}
+.panel h3 {
+    color: #1000ee;
+}
+.contenido {
+    flex: 1;
+    text-align: center;
+    padding: 40px;
+    margin: auto;
+}
+h1 {
+    color: #111111;
+}
+button {
+    background-color: #1000ee;
+    color: white;
+    width: 250px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #080099;
+}
+a[href="/ejercicio1"] button {
+    background-color: #b10da9;
+}
+a[href="/ejercicio2"] button {
+    background-color: #91ce20;
+}
+a[href="/ejercicio1"] button:hover {
+    background-color: #890984;
+}
+a[href="/ejercicio2"] button:hover {
+    background-color: #72a619;
+}

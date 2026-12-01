@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<div class="panel">
+    <img src="{{ url_for('static', filename='logo.jpg') }}" alt="Logo Iplacex">
+    <h2>Erick Vilches</h2>
+    <p>Programación Web</p>
+    <h3>Examen B4</h3>
+    </div>
+    <div class="contenido">
+        <div class="formulario">
+            <h1>Cálculo de compras</h1>
+            <form method="POST">
+                <label>Ingresa tu nombre</label>
+                <input type="text" name="nombre" required>
+                <label>Ingresa tu edad</label>
+                <input type="number" name="edad" min="0" required>
+                <label>Ingresa la cantidad de tarros de pintura a comprar</label>
+                <input type="number" name="cantidad" min="1" required>
+                <button type="submit">Calcular</button>
+            </form>
+            {% if nombre %}
+            <div class="resultado">
+                <p>Nombre del cliente: {{ nombre }}</p>
+                <p>Total sin descuento: ${{ total }}</p>
+                <p>El descuento es: ${{ descuento }}</p>
+                <p>El total a pagar es: ${{ total_pagar }}</p>
+                </div>
+            {% endif %}
+            <br>
+            <a href="/">Volver al menú principal</a>
+        </div>
+        </div>
+</body>
+</html>
